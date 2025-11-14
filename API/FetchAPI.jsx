@@ -19,12 +19,11 @@ const FetchAPI = () => {
     <div>
       <h1>fetch data from API</h1>
       {userData &&
-        userData.map((user) => {
-          return
+        userData.map((user) => (
           <h2>{user.firstName}</h2>;
           <h2>{user.lastName}</h2>;
           <h2>{user.age}</h2>;
-        })}
+        ))}
     </div>
   );
 };
