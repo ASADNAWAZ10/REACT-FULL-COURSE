@@ -23,9 +23,9 @@ const User = ({ UserResource }) => {
   return (
     <div>
       <h1>User list</h1>;
-      {UsersData?.users?.map((user) => {
+      {UsersData?.users?.map((user) => (
         <h1>{user.firstName}</h1>;
-      })}
+      ))}
     </div>
   );
 };
